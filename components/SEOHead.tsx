@@ -12,7 +12,7 @@ export default function SEOHead({
     title,
     description,
     keywords = 'naresh store, landing page, web services',
-    ogImage = '/og-image.png',
+    ogImage = '/logo.png',
     url = 'https://naresh.store'
 }: SEOHeadProps) {
     const fullTitle = `${title} | Naresh Store`;
@@ -45,7 +45,8 @@ export default function SEOHead({
             <link rel="canonical" href={url} />
 
             {/* Favicon */}
-            <link rel="icon" href="/favicon.ico" />
+            <link rel="icon" type="image/png" href="/favicon.png" />
+            <link rel="apple-touch-icon" href="/logo.png" />
         </Head>
     );
 }
